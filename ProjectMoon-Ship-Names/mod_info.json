@@ -1,0 +1,9 @@
+{
+	"id": "PM_ship_names",
+	"name": "Project Moon Ship Names",
+	"author": "WitlessJester",
+	"version": "1.00",
+	"description":"Adds names taken from Abnomalities, EGO, and Lyrics featured in the Project Moon games.",
+	"gameVersion":"0.98a-RC8",
+	"utility": "true",
+}
